@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Studios</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#" class="logo">NEXORA <span>GAMING</span></a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#games">Games</a>
+            <a href="#servers">Servers</a>
+            <a href="#academy">Help</a>
+            <a href="#about">About Nova Studios</a>
+        </div>
+
+        <a href="#games" class="nav-btn">شروع ماجراجویی</a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </nav>
+</header>
+
+<!-- HERO -->
+
+<div class="hero" id="home">
+    <div>
+        <span class="badge">WELCOME TO NEXORA UNIVERSE</span>
+
+        <h1>
+            وارد دنیای<br>
+            <span class="gradient-text">گیمینگ شو</span>
+        </h1>
+
+        <p>
+            بازی‌های موردعلاقه‌ات رو کشف کن،
+            سرورهای جدید پیدا کن و با آموزش‌های
+            تخصصی به سطح بالاتری از گیمینگ برس.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#games" class="primary-btn">کشف بازی‌ها ↗</a>
+            <a href="#academy" class="secondary-btn">آکادمی گیمینگ</a>
+        </div>
+    </div>
+
+    <div class="hero-art">
+        <div class="hero-logo">🎮</div>
+    </div>
+</div>
+
+<!-- STATS -->
+
+<div class="stats">
+    <div class="stat">
+        <h2>100+</h2>
+        <p>بازی قابل معرفی</p>
+    </div>
+
+    <div class="stat">
+        <h2>50+</h2>
+        <p>آموزش تخصصی</p>
+    </div>
+
+    <div class="stat">
+        <h2>20+</h2>
+        <p>راهنمای سرور</p>
+    </div>
+
+    <div class="stat">
+        <h2>∞</h2>
+        <p>ماجراجویی بی‌پایان</p>
+    </div>
+</div>
+
+<!-- GAMES -->
+
+<section id="games">
+    <div class="section-heading">
+        <h2>کتابخانه <span class="gradient-text">بازی‌ها</span></h2>
+        <p>بازی موردعلاقه‌ات رو از بین هزاران دنیای مختلف پیدا کن</p>
+    </div>
+
+    <div class="search-box">
+        <span>🔍</span>
+        <input type="text" id="searchInput" placeholder="جستجوی بازی...">
+    </div>
+
+    <div class="filters">
+        <button class="filter-btn active" data-filter="all">همه</button>
+        <button class="filter-btn" data-filter="fps">تیراندازی</button>
+        <button class="filter-btn" data-filter="openworld">جهان‌باز</button>
+        <button class="filter-btn" data-filter="survival">بقا</button>
+        <button class="filter-btn" data-filter="racing">مسابقه‌ای</button>
+        <button class="filter-btn" data-filter="rpg">نقش‌آفرینی</button>
+    </div>
+
+    <div class="grid" id="gamesGrid">
+
+        <div class="card" data-category="fps" data-name="call of duty">
+            <div class="card-art art-purple">🎯</div>
+
+            <div class="card-content">
+                <span class="card-tag">FPS / SHOOTER</span>
+                <h3>Call of Duty</h3>
+                <p>تجربه نبردهای هیجان‌انگیز، مأموریت‌های داستانی و رقابت‌های آنلاین.</p>
+
+                <div class="card-footer">
+                    <span>PC / Console / Mobile</span>
+                    <button onclick="showInfo('Call of Duty')">اطلاعات بیشتر ↗</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="openworld" data-name="gta v">
+            <div class="card-art art-blue">🚘</div>
+
+            <div class="card-content">
+                <span class="card-tag">OPEN WORLD</span>
+                <h3>GTA V</h3>
+                <p>جهانی آزاد با مأموریت‌های متنوع، رانندگی و تجربه آنلاین با دوستان.</p>
+
+                <div class="card-footer">
+                    <span>PC / Console</span>
+                    <button onclick="showInfo('GTA V')">اطلاعات بیشتر ↗</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="survival" data-name="minecraft">
+            <div class="card-art art-green">⛏️</div>
+            <div class="card-content">
+                <span class="card-tag">SANDBOX / SURVIVAL</span>
+                <h3>Minecraft</h3>
+                <p>ساختن، کشف کردن، زنده ماندن و تجربه دنیایی بدون محدودیت.</p>
+
+                <div class="card-footer">
+                    <span>PC / Mobile / Console</span>
+                    <button onclick="showInfo('Minecraft')">اطلاعات بیشتر ↗</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="racing" data-name="forza horizon">
+            <div class="card-art art-orange">🏎️</div>
+
+            <div class="card-content">
+                <span class="card-tag">RACING</span>
+                <h3>Forza Horizon</h3>
+                <p>مسابقات جذاب، ماشین‌های متنوع و رانندگی در محیط‌های زیبا.</p>
+
+                <div class="card-footer">
+                    <span>PC / Xbox</span>
+                    <button onclick="showInfo('Forza Horizon')">اطلاعات بیشتر ↗</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="rpg" data-name="elden ring">
+            <div class="card-art art-red">⚔️</div>
+
+            <div class="card-content">
+                <span class="card-tag">ACTION RPG</span>
+                <h3>Elden Ring</h3>
+                <p>ماجراجویی در سرزمینی اسرارآمیز با مبارزات چالش‌برانگیز.</p>
+
+                <div class="card-footer">
+                    <span>PC / Console</span>
+                    <button onclick="showInfo('Elden Ring')">اطلاعات بیشتر ↗</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" data-category="survival" data-name="rust">
+            <div class="card-art art-pink">🏕️</div>
+
+            <div class="card-content">
+                <span class="card-tag">SURVIVAL</span>
+                <h3>Rust</h3>
+                <p>بقا در دنیایی آنلاین، جمع‌آوری منابع و ساخت پایگاه با دوستان.</p>
+
+                <div class="card-footer">
+                    <span>PC / Console</span>
+                    <button onclick="showInfo('Rust')">اطلاعات بیشتر ↗</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SERVERS -->
+
+<section id="servers">
+    <div class="section-heading">
+        <h2>دنیای <span class="gradient-text">گیم سرورها</span></h2>
+        <p>با سرورهای مختلف آشنا شو و تجربه آنلاین خودت رو بساز</p>
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="feature">
+            <div class="feature-icon">🌐</div>
+            <h3>سرورهای Minecraft</h3>
+            <p>آشنایی با سرورهای Survival، Creative، SkyBlock و Mini Games.</p>
+            <a href="#" onclick="showInfo('Minecraft Servers')">مشاهده راهنما ↗</a>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">🔫</div>
+            <h3>سرورهای FPS</h3>
+            <p>معرفی سرورهای رقابتی، بازی تیمی و حالت‌های مختلف تیراندازی.</p>
+            <a href="#" onclick="showInfo('FPS Servers')">مشاهده راهنما ↗</a>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">🛠️</div>
+            <h3>ساخت گیم سرور</h3>
+            <p>آشنایی با مفاهیم میزبانی، تنظیمات، مدیریت و راه‌اندازی سرور.</p>
+            <a href="#academy">شروع آموزش ↗</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ACADEMY -->
+
+<section id="academy">
+    <div class="section-heading">
+        <h2>آکادمی <span class="gradient-text">NEXORA</span></h2>
+        <p>یاد بگیر، تمرین کن و حرفه‌ای‌تر بازی کن</p>
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="feature">
+            <div class="feature-icon">🎮</div>
+            <h3>آموزش بازی‌ها</h3>
+            <p>راهنمای شروع، کنترل‌ها، مأموریت‌ها و نکات مهم بازی‌ها.</p>
+            <a href="#" onclick="showInfo('Game Tutorials')">مشاهده آموزش‌ها ↗</a>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">💻</div>
+            <h3>آموزش سرور</h3>
+            <p>یادگیری مفاهیم سرور، مدیریت بازیکنان و تنظیمات گیم سرور.</p>
+            <a href="#" onclick="showInfo('Server Tutorials')">مشاهده آموزش‌ها ↗</a>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">⚡</div>
+            <h3>ترفندهای حرفه‌ای</h3>
+            <p>تنظیمات کاربردی، تکنیک‌های بازی و بهبود تجربه گیمینگ.</p>
+            <a href="#" onclick="showInfo('Pro Tips')">مشاهده ترفندها ↗</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <div class="about-box">
+        <h2>ما <span class="gradient-text">NEXORA</span> هستیم</h2>
+
+        <p>
+            NEXORA یک برند گیمینگ با هدف معرفی بازی‌ها،
+            آموزش گیمرها و ایجاد فضایی برای کشف دنیای سرورهاست.
+            ما باور داریم هر بازی یک دنیای جدید است
+            و هر گیمر شایسته تجربه‌ای بهتر.
+        </p>
+
+        <br>
+
+        <a href="#games" class="primary-btn">ورود به دنیای گیمینگ</a>
+    </div>
+</section>
+
+<footer>
+    <a href="#" class="logo">NEXORA GAMING</a>
+    <p>© 2026 NEXORA Gaming Company — تمام حقوق محفوظ است.</p>
+    <p>made by rastin & arash</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
